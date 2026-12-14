@@ -1,7 +1,6 @@
 <div align="center">
 
-<img width="100%" src="C:\Users\userrm\Desktop\mydocuments\myimage2.jpeg" alt="Pavan Kumar — Computer Science, AI and Data Science" />
-<alt="Computer Science graduate seeking technical roles" />
+<img width="100%" src="./assets/profile-banner.svg" alt="Pavan Kumar — Computer Science, AI and Data Science" />
 
 [![Open to work](https://img.shields.io/badge/Open_to_work-Entry_level_roles-238636?style=for-the-badge)](https://github.com/pavankumar982)
 [![Projects](https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github)](https://github.com/pavankumar982?tab=repositories)
@@ -90,7 +89,9 @@ An educational end-to-end ML engineering project demonstrating reproducible prep
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=pavankumar982&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar982&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository language distribution" />
 <img width="75%" src="https://streak-stats.demolab.com/?user=pavankumar982&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=pavankumar982&amp;theme=github-compact&amp;hide_border=true&amp;area=true" alt="Contribution activity graph" />
+
+[View my live GitHub contribution calendar](https://github.com/pavankumar982#year-list)
+
 
 </div>
 
@@ -102,6 +103,6 @@ I welcome conversations about entry-level technical opportunities and collaborat
 
 **Learn continuously. Build practically. Deliver responsibly.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=100&amp;section=footer" alt="" />
+
 
 </div>
