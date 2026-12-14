@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:164e63,100:2563eb&amp;height=220&amp;section=header&amp;text=Pavan%20Kumar&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=Computer%20Science%20%7C%20AI%20%26%20ML%20%7C%20Data%20Science&amp;descAlignY=60&amp;descSize=17" alt="Pavan Kumar — Computer Science, AI and Data Science" />
+<img width="100%" src="C:\Users\userrm\Desktop\mydocuments\myimage2.jpeg" alt="Pavan Kumar — Computer Science, AI and Data Science" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Science+Engineering+Graduate;Machine+Learning+%26+Data+Science;Python+%7C+SQL+%7C+Predictive+Analytics;Open+to+Entry-Level+Tech+Roles" alt="Computer Science graduate seeking technical roles" />
 
