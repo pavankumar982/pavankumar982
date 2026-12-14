@@ -1,8 +1,7 @@
 <div align="center">
 
 <img width="100%" src="C:\Users\userrm\Desktop\mydocuments\myimage2.jpeg" alt="Pavan Kumar — Computer Science, AI and Data Science" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Science+Engineering+Graduate;Machine+Learning+%26+Data+Science;Python+%7C+SQL+%7C+Predictive+Analytics;Open+to+Entry-Level+Tech+Roles" alt="Computer Science graduate seeking technical roles" />
+<alt="Computer Science graduate seeking technical roles" />
 
 [![Open to work](https://img.shields.io/badge/Open_to_work-Entry_level_roles-238636?style=for-the-badge)](https://github.com/pavankumar982)
 [![Projects](https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github)](https://github.com/pavankumar982?tab=repositories)
